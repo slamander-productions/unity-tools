@@ -1,0 +1,10 @@
+{
+    "name": "SlamanderProductions.EditorTools.Editor",
+    "rootNamespace": "SlamanderProductions.EditorTools",
+    "references": [],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "autoReferenced": true
+}
