@@ -27,3 +27,7 @@ Unity 2021.3 oder neuer, Git installiert und im Suchpfad.
 ## Versionierung
 
 `MAJOR.MIGRATION.PATCH`
+
+## Lizenz
+
+[MIT](LICENSE.md)

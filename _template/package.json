@@ -4,6 +4,7 @@
   "displayName": "Template",
   "description": "TODO",
   "unity": "2021.3",
+  "license": "MIT",
   "author": {
     "name": "slamander-productions"
   },

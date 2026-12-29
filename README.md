@@ -17,3 +17,7 @@ Details stehen in der README des Tools.
 
 `MAJOR.MIGRATION.PATCH`: MAJOR nur auf Ansage, MIGRATION bei nicht rückgängig machbaren Updates,
 PATCH bei jeder Veröffentlichung.
+
+## Lizenz
+
+[MIT](LICENSE.md)

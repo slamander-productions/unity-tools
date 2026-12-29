@@ -47,3 +47,7 @@ Installiert wird erst nach Zustimmung.
 
 Eigenen Ordner unter `Editor/` anlegen, Namespace `SlamanderProductions.EditorTools`, Menüpunkte unter
 `Tools/Editor Tools/`. `.meta`-Dateien mit committen.
+
+## Lizenz
+
+[MIT](LICENSE.md)
